@@ -75,7 +75,7 @@ herdr-app check ~/.config/herdr-app/mods/pixel-browser
 
 ## 🔒 What it runs
 
-Runs `terminal-browser` for the link you clicked, and `node bridge.mjs`: a socket at `~/.local/state/pixel-browser/terminal.sock` (0600, in a 0700 folder) only you can reach, which quits a minute after Herdr does. It uses `herdr-app do` and `hc` for panes and `pbcopy` to paste into an agent (your clipboard is put back), and never presses Enter for you.
+Runs `terminal-browser` for the link you clicked, and `node bridge.mjs`: a socket at `~/.local/state/pixel-browser/terminal.sock` (0600, in a 0700 folder) only you can reach, which quits a minute after Herdr does. It uses `herdr-app do` for panes, `hc keys` to press keys in a terminal (ctrl+g and ctrl+shift+r in a browser when you pick Point or Record, ctrl+v when terminal-browser pastes into an agent), and `pbcopy` to paste into an agent (your clipboard is put back). It never presses Enter for you.
 
 ## 🧰 Troubleshooting
 

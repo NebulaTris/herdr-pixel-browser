@@ -4,6 +4,8 @@ Web links in Herdr's terminals open in terminal-browser, a real browser drawn in
 
 ![Pixel Browser](preview.png)
 
+This is the brief for building Pixel Browser from an empty folder. The files in this repo are one build of it.
+
 ## What you see
 
 - **After a Cmd-click on `https://…`**: a split to the right of the clicked pane running terminal-browser (Chromium drawn with the Kitty graphics protocol), on that URL. A second link in the same tab opens as a new browser tab.
